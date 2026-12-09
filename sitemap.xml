@@ -7,7 +7,7 @@
   <!-- Página principal: Español -->
   <url>
     <loc>https://edgar-colon.mx/</loc>
-    <lastmod>2026-11-17T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-08T19:00:00+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX"
       href="https://edgar-colon.mx/" />
     <xhtml:link rel="alternate" hreflang="en"
@@ -26,13 +26,18 @@
     </image:image>
     <image:image>
       <image:loc>https://edgar-colon.mx/images/edgar-colon/edgar-colon-envioclick-02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://edgar-colon.mx/images/edgar-colon/jackieLopez_edgar-colon.png</image:loc>
+      <image:title>Jackie Lopez (JackieeLopez)</image:title>
+      <image:caption>Retrato de Jackie Lopez (JackieeLopez) publicado en el perfil de Edgar Colón Barrientos (Edgar Colon)</image:caption>
     </image:image>
   </url>
 
   <!-- Página principal: Inglés -->
   <url>
     <loc>https://edgar-colon.mx/en/</loc>
-    <lastmod>2026-11-17T10:00:00+00:00</lastmod>
+    <lastmod>2026-12-08T19:00:00+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX"
       href="https://edgar-colon.mx/" />
     <xhtml:link rel="alternate" hreflang="en"
@@ -51,6 +56,11 @@
     </image:image>
     <image:image>
       <image:loc>https://edgar-colon.mx/images/edgar-colon/edgar-colon-envioclick-02.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://edgar-colon.mx/images/edgar-colon/jackieLopez_edgar-colon.png</image:loc>
+      <image:title>Jackie Lopez (JackieeLopez)</image:title>
+      <image:caption>Portrait of Jackie Lopez (JackieeLopez) published on the profile of Edgar Colón Barrientos (Edgar Colon)</image:caption>
     </image:image>
   </url>
 
