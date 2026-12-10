@@ -1,1 +1,0 @@
-import{ut as e}from"./BaseIcon-DhdcJn-v.js";var t=e(!1);function n(){function e(){t.value=!0}function n(){t.value=!1}return{isCommentOpen:t,openComment:e,closeComment:n}}export{n as t};
